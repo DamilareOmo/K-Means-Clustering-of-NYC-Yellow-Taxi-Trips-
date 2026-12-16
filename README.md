@@ -28,11 +28,10 @@ The script downloads the public Parquet file on the first run and stores it unde
 ## 3. Repository structure
 
 ```text
-module4-kmeans-taxi/
+Module_4_Assignment_K-Means Python Application_Sodiq_Omoniyi/
 ├── kmeans_taxi_sodiq_omoniyi.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
 ├── tests/
 │   └── test_kmeans_taxi.py
 ├── data/                         # downloaded locally; excluded from Git
