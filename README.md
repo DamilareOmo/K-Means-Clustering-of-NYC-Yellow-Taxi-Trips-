@@ -161,3 +161,39 @@ Both projections use the same reproducible subset of up to 10,000 records. Their
 | `umap_coordinates.csv` | UMAP coordinates and cluster labels |
 | `run_summary.txt` | Final K, recommendation, metrics, profiles and runtime |
 | `k_selection_justification.txt` | Plain-language explanation of the recommended K, metric directions, selection heuristic and how to justify a manual override |
+
+## 9. Testing
+
+Run:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The tests cover feature engineering, invalid-record removal, missing columns, empty cleaned data, K-Means++ configuration, invalid K (including K equal to the number of observations), metric ranges, candidate-K recommendation, invalid candidate ranges, mismatched metric inputs, PCA output shape, and UMAP input validation. The UMAP test checks input validation without running the full embedding, so it does not replace an end-to-end UMAP execution.
+
+## 10. Limitations and responsible use
+
+- The analysis uses one month of records and a reproducible sample; results may not generalise to other months, seasons, or the full taxi population.
+- The selected features and cleaning thresholds influence the clusters. Alternative features or thresholds may produce different results.
+- K-Means favours roughly compact, distance-based groups and may be affected by skewness, correlated variables, and outliers.
+- Internal validation indices are heuristics and can disagree. The composite recommendation should be interpreted with the plots and cluster profiles.
+- PCA and UMAP are visual aids, not proof of cluster validity.
+- TLC trip records may contain reporting errors or inaccuracies. Do not use these exploratory clusters to make decisions about identifiable individual passengers or drivers.
+
+## 11. References
+
+Caliński, T., & Harabasz, J. (1974). A dendrite method for cluster analysis. *Communications in Statistics, 3*(1), 1–27. <https://doi.org/10.1080/03610927408827101>
+
+Davies, D. L., & Bouldin, D. W. (1979). A cluster separation measure. *IEEE Transactions on Pattern Analysis and Machine Intelligence, PAMI-1*(2), 224–227. <https://doi.org/10.1109/TPAMI.1979.4766909>
+
+Lloyd, S. (1982). Least squares quantization in PCM. *IEEE Transactions on Information Theory, 28*(2), 129–137. <https://doi.org/10.1109/TIT.1982.1056489>
+
+McInnes, L., Healy, J., & Melville, J. (2018). UMAP: Uniform Manifold Approximation and Projection for dimension reduction. *arXiv*. <https://arxiv.org/abs/1802.03426>
+
+New York City Taxi and Limousine Commission. (n.d.). *TLC trip record data*. <https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page>
+
+Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830. <https://jmlr.org/papers/v12/pedregosa11a.html>
+
+Registry of Open Data on AWS. (n.d.). *NYC TLC trip record data*. <https://registry.opendata.aws/nyc-tlc-trip-records-pds/>
+
