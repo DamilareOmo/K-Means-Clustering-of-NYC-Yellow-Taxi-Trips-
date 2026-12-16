@@ -183,17 +183,20 @@ The tests cover feature engineering, invalid-record removal, missing columns, em
 
 ## 11. References
 
-Caliński, T., & Harabasz, J. (1974). A dendrite method for cluster analysis. *Communications in Statistics, 3*(1), 1–27. <https://doi.org/10.1080/03610927408827101>
+Amazon Web Services. (n.d.). NYC taxi and limousine commission (TLC) trip record data. Registry of Open Data on AWS. https://registry.opendata.aws/nyc-tlc-trip-records-pds/ 
 
-Davies, D. L., & Bouldin, D. W. (1979). A cluster separation measure. *IEEE Transactions on Pattern Analysis and Machine Intelligence, PAMI-1*(2), 224–227. <https://doi.org/10.1109/TPAMI.1979.4766909>
+Arthur, D., & Vassilvitskii, S. (2007). k-means++: The advantages of careful seeding. In Proceedings of the Eighteenth Annual ACM-SIAM Symposium on Discrete Algorithms (pp. 1027–1035). Society for Industrial and Applied Mathematics. 
 
-Lloyd, S. (1982). Least squares quantization in PCM. *IEEE Transactions on Information Theory, 28*(2), 129–137. <https://doi.org/10.1109/TIT.1982.1056489>
+Calinski, T., & Harabasz, J. (1974). A dendrite method for cluster analysis. Communications in Statistics, 3(1), 1–27. https://doi.org/10.1080/03610927408827101 
 
-McInnes, L., Healy, J., & Melville, J. (2018). UMAP: Uniform Manifold Approximation and Projection for dimension reduction. *arXiv*. <https://arxiv.org/abs/1802.03426>
+Davies, D. L., & Bouldin, D. W. (1979). A cluster separation measure. IEEE Transactions on Pattern Analysis and Machine Intelligence, PAMI-1(2), 224–227. https://doi.org/10.1109/TPAMI.1979.4766909 
 
-New York City Taxi and Limousine Commission. (n.d.). *TLC trip record data*. <https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page>
+McInnes, L., Healy, J., & Melville, J. (2018). UMAP: Uniform manifold approximation and projection for dimension reduction. arXiv. https://doi.org/10.48550/arXiv.1802.03426 
 
-Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830. <https://jmlr.org/papers/v12/pedregosa11a.html>
+NYC Taxi and Limousine Commission. (n.d.). TLC trip record data. https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page 
 
-Registry of Open Data on AWS. (n.d.). *NYC TLC trip record data*. <https://registry.opendata.aws/nyc-tlc-trip-records-pds/>
+Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. Journal of Machine Learning Research, 12, 2825–2830. 
 
+Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. Journal of Computational and Applied Mathematics, 20, 53–65. https://doi.org/10.1016/0377-0427(87)90125-7 
+
+Tukey, J. W. (1977). Exploratory data analysis. Addison-Wesley. 
