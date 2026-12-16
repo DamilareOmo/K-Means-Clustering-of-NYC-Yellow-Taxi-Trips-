@@ -1,0 +1,6 @@
+TEST STATUS – MODULE 4 K-MEANS APPLICATION
+
+Unit tests: 13 passed, 0 failed in the prepared development environment.
+Python syntax compilation: passed.
+Output-writing smoke test: passed with synthetic data; UMAP embedding was mocked.
+
