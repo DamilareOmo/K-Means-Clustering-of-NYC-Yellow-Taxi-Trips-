@@ -34,6 +34,7 @@ Module_4_Assignment_K-Means Python Application_Sodiq_Omoniyi/
 ├── README.md
 ├── tests/
 │   └── test_kmeans_taxi.py
+├── test_status.txt
 ├── data/                         # downloaded locally; excluded from Git
 └── outputs/                      # generated locally; excluded from Git
 
