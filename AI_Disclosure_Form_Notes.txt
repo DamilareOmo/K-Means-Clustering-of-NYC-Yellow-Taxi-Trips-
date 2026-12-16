@@ -1,0 +1,104 @@
+MODULE 4 – AI USAGE DISCLOSURE FORM NOTES
+
+The AI Disclosure Form submitted with this assignment may truncate long responses in its fixed-size fields. This supporting document provides the complete questions and responses, including the initial prompts used verbatim and a description of the refinement process. It is intended to
+accompany, not replace, the university’s prescribed AI Disclosure Form.
+
+Question 1: Did you use any AI tool(s) to assist with this assignment? Yes. List the AI tool(s) you used and briefly describe the purpose. 
+
+Answer: AI tool used: ChatGPT (OpenAI), GPT-6.
+
+I used ChatGPT to support the planning, development, testing, explanation, and documentation of the report. The project utilises the NYC Taxi and Limousine Commission (TLC) Yellow Taxi Trip Records, obtained from the AWS Registry of Open Data. The objective was to develop a Python application that preprocesses taxi-trip data, applies K-Means clustering, evaluates alternative cluster counts, visualises the resulting groups, and produces outputs that can be interpreted in a business context.
+
+Specifically, I leveraged ChatGPT for the following purposes:
+1. Assignment interpretation and project planning: Reviewing the assignment instructions and rubric, segmenting the work into manageable stages, and planning the Python application and its
+supporting deliverables.
+
+2. Dataset selection and understanding: Brainstorming suitable public datasets and selecting the NYC TLC Yellow Taxi Trip Records available through the AWS Registry of Open Data. ChatGPT assisted in explaining the dataset structure and identifying relevant fields for clustering.
+
+3. Technical brainstorming and methodology: Exploring how unsupervised learning could group taxi trips using trip distance, trip duration, passenger count, and fare amount. I also used ChatGPT to clarify preprocessing, feature engineering, standardisation, and the assumptions underlying K-Means.
+
+4. Python application development: Receiving assistance with organising the Python code into functions, implementing data download and loading, cleaning, and validating records, applying StandardScaler, fitting K-Means, and exporting the resulting cluster assignments and profiles.
+
+5. Cluster-count selection and evaluation: Exploring methods to assess candidate values of K, rather than selecting a cluster count without justification. ChatGPT assisted in explaining and implementing the Elbow Method, Silhouette Score, Davies-Bouldin Index, and Calinski-Harabasz Index, and assisted in documenting the limitations of combining these measures into a project-specific recommendation.
+
+6. Algorithm and visualisation improvements: Clarifying K-Means++ initialisation and the roles of PCA and UMAP. The support helped distinguish dimensionality-reduction visualisations from quantitative clustering validation metrics.
+
+7. Testing and debugging: Interpreting Python and PyCharm errors, suggesting dependency installation and test commands, and assisting in structuring unit tests and output checks.
+
+8. Code readability and documentation: Improving section headings, function doc strings, inline explanations, README content, and the executive summary to ensure the application can be followed and reviewed by another reader.
+
+9. Academic writing and critical evaluation: Organising the executive summary, explaining the observed cluster profiles, developing the model-selection justification, and identifying limitations related to interpretation, and generalisability. size, cluster interpretation and generalisability.
+
+ChatGPT was used as a support and learning tool for brainstorming, technical clarification, code development, and refinement. I remain responsible for reviewing the code, executing the application, checking the generated outputs, determining whether the analytical choices are
+appropriate, and presenting conclusions that are supported by the actual results.
+
+
+Question 2. To demonstrate effective AI use, please provide your initial prompt(s) and a brief description of the steps you took to refine and iterate on the AI's output. 
+
+Answer: 
+A. Initial prompt 
+
+
+Initial assignment prompt: "I need some guidance with my Module 4 K-Means assignment. I'd like the solution to follow the assignment instructions so all required areas are properly covered. I'd like you to guide me in building the Python application, walk me through the steps, and produce the report."
+
+Second prompt
+
+“For the assignment, can I include the three principal evaluation metrics (Silhouette, Davies-Bouldin and Calinski-Harabasz) alongside UMAP for 2D visualisation of clusters.”
+
+These prompts are reproduced exactly as supplied in the conversation. Subsequent questions and instructions clarified the implementation, assessed the methodology, and improved the presentation of the submitted code.
+
+B. Refinement steps and subsequent modifications
+
+1. Translating the assignment into a practical Python workflow: The initial response was refined to align with the assignment’s requirement to build and test a Python K-Means application in PyCharm. I clarified that PyCharm was already installed on my Mac. Consequently, the guidance focused on project structure, Python interpreter configuration, dependency installation, application execution, and unit testing rather than IDE installation.
+
+2. Dataset and feature selection: The project utilised the NYC TLC Yellow Taxi Trip Records dataset available via AWS. The application was structured around four numerical features: trip distance, engineered trip duration, passenger count, and fare amount. The preprocessing workflow was refined to validate records, remove observations outside defined plausibility limits, and standardise the selected features prior to applying K-Means.
+
+3. Improving the justification for the number of clusters: The initial approach of using a fixed cluster count was reconsidered. I inquired about methods for determining the appropriate number of clusters and how changes to K should be justified in the report. This prompted a comparison of candidate values from K=2 to K=8 using inertia, Silhouette Score, Davies-Bouldin Index, and Calinski-Harabasz Index. An Elbow Method plot and a documented composite percentile-ranking recommendation were incorporated. The selection report explicitly characterises the composite score as a project-specific heuristic, acknowledging that individual metrics may favour different values of K.
+
+4. Clarifying K-Means++: I inquired whether K-Means++ was included in the implementation. The code was reviewed and refined to explicitly specify the initialisation method as init="k-means++" rather than relying solely on the library default. The rationale for K-Means++ and the use of multiple initialisations were also documented in the code.
+
+5. Distinguishing PCA and UMAP from clustering validation: I questioned the necessity of PCA and the inclusion of UMAP. The methodology was refined to employ PCA and UMAP solely as two-dimensional visualisation techniques, while the three clustering validation metrics were calculated in the original standardised four-feature space. This distinction was maintained in the documentation to prevent misinterpretation of visual projections as evidence of clustering quality.
+
+6. Improving code structure and comments: I requested numbered section headings with separator lines throughout the Python file, mirroring a structured programming lab submission. The code was organized into clearly labeled stages, with expanded function docstrings and comments to elucidate key operations and technical decisions. This approach aimed to enhance the navigability and comprehensibility of the source code for the professor.
+
+C. Critical review of AI-generated output
+
+AI-generated code, explanations, and recommendations were regarded as suggestions requiring critical review. Specifically, the recommended number of clusters was not accepted solely based on the application's output. Validation metrics were compared, their differing preferred directions were considered, and cluster profiles were analysed to determine whether the increased complexity of K=4 was interpretable.
+
+The preprocessing thresholds were considered analytical decisions rather than absolute rules. IQR flags were interpreted as indicators of statistical extremity rather than definitive evidence of erroneous data. PCA and UMAP were utilised as visual aids, not as validation metrics. The actual generated output files informed the updated numerical findings in the executive summary.
+
+Question 3. List at least one source you consulted to verify the AI-generated content in your work. 
+
+Answer: The following official technical documentation and academic sources served as verification references for the dataset, implementation, and clustering methodology. These sources provide benchmarks against which the AI-assisted explanations and code choices were evaluated.
+
+1. Amazon Web Services. (n.d.). NYC Taxi and Limousine Commission (TLC) Trip Record Data. Registry of Open Data on AWS. https://registry.opendata.aws/nyc-tlc-trip-records-pds/
+
+2. NYC Taxi and Limousine Commission. (n.d.). TLC Trip Record Data. https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+
+3. Scikit-learn. (n.d.). KMeans. https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html
+
+4. Scikit-learn. (n.d.). StandardScaler. https://scikit learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html
+
+5.Scikit-learn. (n.d.). Clustering performance evaluation. https://scikit-learn.org/stable/modules/clustering.html#clustering-performance-evaluation
+
+6. Scikit-learn. (n.d.). silhouette_score. https://scikit-learn.org/stable/modules/generated/sklearn.metrics.silhouette_score.html
+
+7. Arthur, D., & Vassilvitskii, S. (2007). k-means++: The advantages of careful seeding. In Proceedings of the Eighteenth Annual ACM-SIAM Symposium on Discrete Algorithms (pp. 1027–1035). Society for Industrial and Applied Mathematics.
+
+8. Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. Journal of Computational and Applied Mathematics, 20, 53–65. https://doi.org/10.1016/0377-0427(87)90125-7
+
+9. Davies, D. L., & Bouldin, D. W. (1979). A cluster separation measure. IEEE Transactions on Pattern Analysis and Machine Intelligence, PAMI-1(2), 224–227.  https://doi.org/10.1109/TPAMI.1979.4766909
+
+10. Caliński, T., & Harabasz, J. (1974). A dendrite method for cluster analysis. Communications in Statistics, 3(1), 1–27.  https://doi.org/10.1080/03610927408827101
+
+11. McInnes, L., Healy, J., & Melville, J. (2018). UMAP: Uniform manifold approximation and projection for dimension reduction. arXiv. https://arxiv.org/abs/1802.03426
+
+
+
+
+
+
+
+
+
+
